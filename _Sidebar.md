@@ -7,3 +7,5 @@ ______________
 * [握手包](https://github.com/orecraft/OreNetwork/wiki/%E6%8F%A1%E6%89%8B%E5%8C%85(00-01))
 * [握手同意包](https://github.com/orecraft/OreNetwork/wiki/%E6%8F%A1%E6%89%8B%E5%90%8C%E6%84%8F%E5%8C%85(02-01))
 * [心跳包](https://github.com/orecraft/OreNetwork/wiki/%E5%BF%83%E8%B7%B3%E5%8C%85(00-02))
+* [打洞包](https://github.com/orecraft/OreNetwork/wiki/%E6%89%93%E6%B4%9E%E5%8C%85(33-06))
+* [打洞命令包](https://github.com/orecraft/OreNetwork/wiki/%E6%89%93%E6%B4%9E%E5%91%BD%E4%BB%A4%E5%8C%85(33-07))
